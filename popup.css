@@ -1,0 +1,21 @@
+body {
+  width: 340px;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f6f4ff;
+  color: #1f2937;
+}
+header { background: #6d28d9; color: #fff; padding: 10px 14px; }
+h1 { margin: 0; font-size: 18px; }
+h2 { margin: 0 0 10px; font-size: 16px; }
+#menu { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 14px; }
+#menu button {
+  border: 1px solid #c4b5fd;
+  background: #fff;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+#menu button.active { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+#tool { padding: 0 14px 14px; }
+.big { font-size: 28px; font-weight: bold; text-align: center; }
